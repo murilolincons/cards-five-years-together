@@ -1,18 +1,18 @@
-# Desafio Frontend Mentor - Blog Preview Card 🟨
+# Projeto Pessoal - Cards Five Pillars of a Good Relationship ❤️
 
-![Design preview for the Blog preview card coding challenge](./preview.jpg)
+# Preview do Projeto
+
+![Preview do Projeto](./assets/images/cards-five-years-together.gif)
 
 # 1. Visão Geral
 
-Este projeto consiste na construção de um Blog Preview Card, baseado em um desafio do Frontend Mentor, com foco em HTML e CSS. O objetivo é recriar o layout o mais fiel possível ao design fornecido, contemplando versões mobile e desktop, além de estados de hover e focus para elementos interativos.
+Este projeto consiste na construção de cartões sobre os 5 pilares de um bom relacionamento, em comemoração aos 5 anos de namoro ao lado da minha namorada (e futura esposa), com foco em HTML e CSS. O objetivo é criar um layout responsivo, além de elementos interativos.
 
 # 2. Objetivo
 
-- Reproduzir o layout do card conforme o design; 
-
 - Aplicar boas práticas frontend (HTML e CSS);
 
-- Possuir responsividade diferentes dispositivos (Desktop e Mobile);
+- Possuir versões para diferentes dispositivos (Desktop e Mobile);
 
 - Implementar interação.
 
